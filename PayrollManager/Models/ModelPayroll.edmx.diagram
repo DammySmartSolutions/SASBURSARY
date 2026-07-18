@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="19aa31f32b9f41019a7f236517bf5576" Name="Diagram1" ZoomLevel="56">
+        <EntityTypeShape EntityType="PayrollModel.tblPayslip" Width="1.5" PointX="6.875" PointY="0.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="PayrollModel.tblSalary" Width="1.5" PointX="0.75" PointY="9.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="PayrollModel.tblLoans" Width="1.5" PointX="10.75" PointY="3.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblAcademicBackgrounds" Width="1.5" PointX="0.75" PointY="0.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblLocalGovt" Width="1.5" PointX="11.75" PointY="0.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblRelationship" Width="1.5" PointX="13.75" PointY="0.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblStateofOrigin" Width="1.5" PointX="13.75" PointY="12.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblBankDetails" Width="1.5" PointX="3.375" PointY="7.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblNextofKins" Width="1.5" PointX="5.375" PointY="9.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblGradeStep" Width="1.5" PointX="12.375" PointY="14.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblPaymentValue" Width="1.5" PointX="5.375" PointY="15.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblRoleofUser" Width="1.5" PointX="5.75" PointY="12.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblPensionDetails" Width="1.5" PointX="3.375" PointY="17.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblSchoolDetails" Width="1.5" PointX="17.75" PointY="7.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblCompanyid" Width="1.5" PointX="0.75" PointY="18.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblStaffTypes" Width="1.5" PointX="19.375" PointY="4.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblStaffTypeClass" Width="1.5" PointX="3.375" PointY="4.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblEmployeeClass" Width="1.5" PointX="5.375" PointY="6.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblSalaryGroup" Width="1.5" PointX="7.375" PointY="19.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblPaymentType" Width="1.5" PointX="13.375" PointY="3.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblAllowances" Width="1.5" PointX="9.375" PointY="19.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblDeduction" Width="1.5" PointX="11.375" PointY="7.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblSalaryScale" Width="1.5" PointX="13.375" PointY="6.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblAllowanceScale" Width="1.5" PointX="0.75" PointY="14.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblAllowanceScaleFlat" Width="1.5" PointX="7.75" PointY="15.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblDeductionScale" Width="2.625" PointX="9.75" PointY="15.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblNetPay" Width="1.5" PointX="3.375" PointY="0.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblOptionValue" Width="1.5" PointX="10.375" PointY="10.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblTaxRelief" Width="1.5" PointX="20.375" PointY="7.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblAutoPayrollID" Width="1.5" PointX="7.375" PointY="9.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblCreatePayroll" Width="1.5" PointX="16.375" PointY="0.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblEmployees" Width="1.5" PointX="11.375" PointY="20.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblBursaryNumber" Width="1.5" PointX="12.375" PointY="17.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblStaffDesignation" Width="1.5" PointX="7.375" PointY="6.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblSalaryAllowance" Width="2.125" PointX="14.375" PointY="18.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblSalaryDeduction" Width="2.125" PointX="20.375" PointY="14.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblPensionAmount" Width="1.5" PointX="17.375" PointY="18.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblTax" Width="1.5" PointX="19.375" PointY="19.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblTotalPay" Width="1.5" PointX="20.375" PointY="10.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblReportPayrollTotal" Width="1.5" PointX="21.375" PointY="0.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblAccountingYear" Width="1.5" PointX="16.375" PointY="11.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblmonth" Width="1.5" PointX="3.375" PointY="21.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblBudgetYear" Width="1.5" PointX="0.75" PointY="21.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblFaculty" Width="1.5" PointX="21.375" PointY="4.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblDept" Width="1.5" PointX="21.375" PointY="19.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblUnits" Width="1.5" PointX="18.375" PointY="0.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblCompositePayment" Width="1.5" PointX="5.375" PointY="22.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblInvoiceRegistration" Width="1.5" PointX="22.375" PointY="7.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblContractRegistration" Width="1.5" PointX="21.375" PointY="22.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblRemittanceProcessing" Width="1.5" PointX="23.375" PointY="0.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblCreditorPaymentProcessing" Width="1.5" PointX="23.375" PointY="13.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblContractorAdvanceInvoiceRegistration" Width="1.5" PointX="13.375" PointY="23.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblTaxTypes" Width="1.5" PointX="15.375" PointY="23.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblChartofAccount" Width="1.5" PointX="17.375" PointY="23.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblChartofAccountHeading" Width="1.5" PointX="23.375" PointY="19.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblBudgetCategory" Width="1.5" PointX="23.75" PointY="22.75" />
+        <EntityTypeShape EntityType="PayrollModel.AuditLog" Width="1.5" PointX="25.375" PointY="0.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblVoteBook" Width="1.5" PointX="5.375" PointY="25.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblVendorAutoTable" Width="1.5" PointX="7.375" PointY="25.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblVendorBankDetails" Width="1.5" PointX="25.375" PointY="11.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblVendorDetail" Width="1.5" PointX="25.375" PointY="15.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblAccountType" Width="1.5" PointX="25.375" PointY="19.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblCompanyBankAutoTable" Width="1.5" PointX="25.375" PointY="25.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblLPOItems" Width="1.5" PointX="15.375" PointY="26.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblModeofPayment" Width="1.5" PointX="17.375" PointY="26.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblLPOAutoTable" Width="1.5" PointX="26.375" PointY="22.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblLPODetails" Width="1.5" PointX="26.375" PointY="4.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblAccountingPoint" Width="1.5" PointX="27.375" PointY="0.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblNatureofPayment" Width="1.5" PointX="0.75" PointY="27.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblCompanyBankDetails" Width="1.5" PointX="27.375" PointY="9.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblGECPVAutoTable" Width="1.5" PointX="27.375" PointY="18.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblGeneralExpCommit" Width="1.5" PointX="19.375" PointY="27.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblGeneralExpenditurePaymentVoucher" Width="1.5" PointX="27.375" PointY="13.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblContractorPayFinalAcct" Width="1.5" PointX="21.375" PointY="27.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblContractorProcessingDetails" Width="2.375" PointX="28.375" PointY="3.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblRequistionTypes" Width="1.5" PointX="7.375" PointY="28.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblContractorProcessAutoTable" Width="1.5" PointX="27.375" PointY="25.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblCashAdvanceClearAudit" Width="1.5" PointX="11.5" PointY="29.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblBudgetProcessingCommitment" Width="2.125" PointX="23.375" PointY="28.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblJobStatus" Width="1.5" PointX="28.375" PointY="21.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblPendingList" Width="1.5" PointX="26.375" PointY="28.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblEmployeeTerminationList" Width="1.5" PointX="28.375" PointY="28.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblPersons" Width="1.5" PointX="29.375" PointY="0.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblChartofAccountRealTable" Width="1.5" PointX="29.375" PointY="8.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblChartofAccountTemp" Width="1.5" PointX="29.375" PointY="12.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblAccountingUnit" Width="1.5" PointX="29.375" PointY="16.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblUploadTemplate" Width="1.5" PointX="29.375" PointY="24.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblPurchaseInvoiceNo" Width="1.5" PointX="7.375" PointY="22.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblFacultyTemp" Width="1.5" PointX="14.375" PointY="30.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblDeptTemp" Width="1.5" PointX="16.375" PointY="30.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblUnitTemp" Width="1.5" PointX="30.375" PointY="19.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblCompanyBankDetailsTemp" Width="1.5" PointX="30.375" PointY="27.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblStaffDesignTemp" Width="1.5" PointX="31.375" PointY="0.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblSalaryScaleTemp" Width="1.5" PointX="31.375" PointY="3.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblAllowanceScaleFlatTemp" Width="1.5" PointX="31.375" PointY="7.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblAllowancesTemp" Width="1.5" PointX="31.375" PointY="11.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblDeductionTemp" Width="1.5" PointX="31.375" PointY="14.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblDataUploadforEmployee" Width="1.5" PointX="18.375" PointY="31.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblAcademicBackgroundTemp" Width="1.5" PointX="20.375" PointY="31.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblBankDetailsTemp" Width="1.5" PointX="31.375" PointY="22.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblEmployeeTemp" Width="1.5" PointX="30.375" PointY="31.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblNextofKinTemp" Width="1.5" PointX="32.375" PointY="17.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblPensionDetailsTemp" Width="1.5" PointX="32.375" PointY="26.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblDeptBudgetCode" Width="1.5" PointX="0.75" PointY="24.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblFacultyBudgetCode" Width="1.5" PointX="2.75" PointY="24.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblFinancialBudget" Width="1.5" PointX="32.375" PointY="29.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblInvoiceCodingAutoTable" Width="1.5" PointX="33.375" PointY="6.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblInvoiceCodingDeduction" Width="1.5" PointX="33.375" PointY="9.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblInvoiceCoding" Width="1.5" PointX="14.375" PointY="33.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblAuditInvoices" Width="1.5" PointX="10.375" PointY="34.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblStudentUploadPaymentReal" Width="1.5" PointX="0.75" PointY="30.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblStudentUploadTemp" Width="1.5" PointX="2.75" PointY="30.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblBankName" Width="1.5" PointX="5.375" PointY="31.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblDeductionScaleFlat" Width="1.625" PointX="14.375" PointY="14.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblEmpSalAllowance" Width="1.5" PointX="18" PointY="15" />
+        <EntityTypeShape EntityType="PayrollModel.tblDeductionScaleFlatTemp" Width="1.5" PointX="7.375" PointY="31.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblSalaryAllowanceTemp" Width="1.5" PointX="33.375" PointY="0.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblSalaryDeductionTemp" Width="1.5" PointX="33.375" PointY="12.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblPensionAmountTemp" Width="1.5" PointX="33.375" PointY="21.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblTaxTemp" Width="1.5" PointX="5.375" PointY="34.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblNetPayTemp" Width="1.5" PointX="7.375" PointY="34.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblReportDeduction" Width="1.5" PointX="34.375" PointY="16.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblPensionFundAdministrator" Width="1.5" PointX="16.375" PointY="34.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblPensionReport" Width="1.5" PointX="22.375" PointY="34.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblLoadVendorTemp" Width="1.5" PointX="24.375" PointY="34.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblConfig" Width="1.5" PointX="34.375" PointY="26.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblCreateAdminUser" Width="1.5" PointX="34.375" PointY="30.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblBranch" Width="1.5" PointX="32.375" PointY="34.75" />
+        <EntityTypeShape EntityType="PayrollModel.tblCreateAdmin" Width="1.5" PointX="0.75" PointY="4.75" />
+        </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

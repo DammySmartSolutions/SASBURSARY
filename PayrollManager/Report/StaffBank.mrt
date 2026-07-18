@@ -1,0 +1,780 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<StiSerializer version="1.02" type="Net" application="StiReport">
+  <Dictionary Ref="1" type="Dictionary" isKey="true">
+    <BusinessObjects isList="true" count="0" />
+    <Databases isList="true" count="1">
+      <PayrollManager Ref="2" type="Stimulsoft.Report.Dictionary.StiSqlDatabase" isKey="true">
+        <Alias>PayrollManager</Alias>
+        <ConnectionStringEncrypted>4DbRCdwBMYViSeFcdwBtKsLcsShFBdPZ8GHohOoAd3vCfFPLT0tDyOJcTcxnRPcX41bRo00DMYHzRu3MwxQlY8UUaQlGXrrN+QjJyWdc5GfVfNFoYlRyrWdH/VhqRK0j2UD7K81ssrzhRo3c5Xg1v5AW9ShbVBH1clqEyWQEInuRxKvvTWsRzWJH5ZjEHOQP0njRC0hMIjV6e6wIZz3hKsJwyw==</ConnectionStringEncrypted>
+        <Name>PayrollManager</Name>
+      </PayrollManager>
+    </Databases>
+    <DataSources isList="true" count="2">
+      <tblSchoolDetails Ref="3" type="Stimulsoft.Report.Dictionary.StiSqlSource" isKey="true">
+        <Alias>tblSchoolDetails</Alias>
+        <Columns isList="true" count="7">
+          <value>Address,System.String</value>
+          <value>CompanyID,System.Int64</value>
+          <value>Email,System.String</value>
+          <value>Name,System.String</value>
+          <value>Phone,System.String</value>
+          <value>SchoolID,System.Int64</value>
+          <value>Logo,System.String</value>
+        </Columns>
+        <CommandTimeout>30</CommandTimeout>
+        <Dictionary isRef="1" />
+        <Key>9a7e86dc3d3c4566bdc7e3e0897ad0f4</Key>
+        <Name>tblSchoolDetails</Name>
+        <NameInSource>PayrollManager</NameInSource>
+        <Parameters isList="true" count="1">
+          <value>_x0040_CompanyID,,8,0</value>
+        </Parameters>
+        <SqlCommand>select * from tblSchoolDetails
+where CompanyID= @CompanyID
+</SqlCommand>
+      </tblSchoolDetails>
+      <tblBankDetails Ref="4" type="Stimulsoft.Report.Dictionary.StiSqlSource" isKey="true">
+        <Alias>tblBankDetails</Alias>
+        <Columns isList="true" count="8">
+          <value>AccountName,System.String</value>
+          <value>AccountNo,System.String</value>
+          <value>BankID,System.Int64</value>
+          <value>BankName,System.String</value>
+          <value>BursaryID,System.Int64</value>
+          <value>CompanyID,System.Int64</value>
+          <value>StaffID,System.String</value>
+          <value>SortCode,System.String</value>
+        </Columns>
+        <CommandTimeout>30</CommandTimeout>
+        <Dictionary isRef="1" />
+        <Key>98754862c0894789860c7773bfc8e9d0</Key>
+        <Name>tblBankDetails</Name>
+        <NameInSource>PayrollManager</NameInSource>
+        <Parameters isList="true" count="1">
+          <value>_x0040_CompanyID,,8,0</value>
+        </Parameters>
+        <SqlCommand>select * from tblBankDetails
+WHERE CompanyID=@CompanyID</SqlCommand>
+      </tblBankDetails>
+    </DataSources>
+    <Relations isList="true" count="0" />
+    <Report isRef="0" />
+    <Resources isList="true" count="0" />
+    <Variables isList="true" count="0" />
+  </Dictionary>
+  <EngineVersion>EngineV2</EngineVersion>
+  <GlobalizationStrings isList="true" count="0" />
+  <Key>acb2dd472d40475d9ed115adb76c54df</Key>
+  <MetaTags isList="true" count="0" />
+  <Pages isList="true" count="1">
+    <Page1 Ref="5" type="Page" isKey="true">
+      <Border>All;Black;2;Solid;False;4;Black</Border>
+      <Brush>Transparent</Brush>
+      <Components isList="true" count="6">
+        <PageFooterBand1 Ref="6" type="PageFooterBand" isKey="true">
+          <Border>All;Black;2;Solid;False;4;Black</Border>
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,8.39,10.91,0.6</ClientRectangle>
+          <Components isList="true" count="3">
+            <Text23 Ref="7" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>8.7,0.4,2.1,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Guid>21185031b78d46fda0c7a9d9fc0b0f77</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text23</Name>
+              <Page isRef="5" />
+              <Parent isRef="6" />
+              <Text>{Time}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>SystemVariables</Type>
+              <VertAlignment>Bottom</VertAlignment>
+            </Text23>
+            <Text28 Ref="8" type="Text" isKey="true">
+              <Border>None;White;1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>6.7,0.4,1.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Guid>f7618c5ee5bd4da98355c0af4861573a</Guid>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text28</Name>
+              <Page isRef="5" />
+              <Parent isRef="6" />
+              <Text>Date Printed:</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Bottom</VertAlignment>
+            </Text28>
+            <Text10 Ref="9" type="Text" isKey="true">
+              <Brush>White</Brush>
+              <ClientRectangle>4.3,0.41,1.5,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text10</Name>
+              <Page isRef="5" />
+              <Parent isRef="6" />
+              <Text>{PageNumber}</Text>
+              <TextBrush>Black</TextBrush>
+            </Text10>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Guid>7eb47ab6848b411aad2dd4f4873b3471</Guid>
+          <Name>PageFooterBand1</Name>
+          <Page isRef="5" />
+          <Parent isRef="5" />
+        </PageFooterBand1>
+        <DatatblSchoolDetails Ref="10" type="DataBand" isKey="true">
+          <Border>All;Black;2;Solid;False;4;Black</Border>
+          <Brush>Transparent</Brush>
+          <BusinessObjectGuid isNull="true" />
+          <ClientRectangle>0,0.2,10.91,1.7</ClientRectangle>
+          <Components isList="true" count="5">
+            <Image1 Ref="11" type="Image" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,0.1,1.5,1.5</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <ImageBytes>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
+IfD/AQlZErHYumIVAAAAAElFTkSuQmCC</ImageBytes>
+              <Margins>0,0,0,0</Margins>
+              <Name>Image1</Name>
+              <Page isRef="5" />
+              <Parent isRef="10" />
+            </Image1>
+            <DatatblSchoolDetails_Name Ref="12" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>1.9,0.1,9,0.5</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial Black,14</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>DatatblSchoolDetails_Name</Name>
+              <Page isRef="5" />
+              <Parent isRef="10" />
+              <Text>{tblSchoolDetails.Name}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <VertAlignment>Center</VertAlignment>
+            </DatatblSchoolDetails_Name>
+            <DatatblSchoolDetails_Address Ref="13" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>1.9,0.6,9,0.5</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial Black,12</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>DatatblSchoolDetails_Address</Name>
+              <Page isRef="5" />
+              <Parent isRef="10" />
+              <Text>{tblSchoolDetails.Address}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <VertAlignment>Center</VertAlignment>
+            </DatatblSchoolDetails_Address>
+            <DatatblSchoolDetails_Phone Ref="14" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>1.9,1.1,3.8,0.5</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial Black,10</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>DatatblSchoolDetails_Phone</Name>
+              <Page isRef="5" />
+              <Parent isRef="10" />
+              <Text>{tblSchoolDetails.Phone}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <VertAlignment>Center</VertAlignment>
+            </DatatblSchoolDetails_Phone>
+            <DatatblSchoolDetails_Email Ref="15" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>5.7,1.1,5.2,0.5</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial Black,10</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>DatatblSchoolDetails_Email</Name>
+              <Page isRef="5" />
+              <Parent isRef="10" />
+              <Text>{tblSchoolDetails.Email}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <VertAlignment>Center</VertAlignment>
+            </DatatblSchoolDetails_Email>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <DataSourceName>tblSchoolDetails</DataSourceName>
+          <Filters isList="true" count="0" />
+          <Name>DatatblSchoolDetails</Name>
+          <Page isRef="5" />
+          <Parent isRef="5" />
+          <Sort isList="true" count="0" />
+        </DatatblSchoolDetails>
+        <ColumnHeaderBand1 Ref="16" type="Stimulsoft.Report.Components.StiColumnHeaderBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,2.3,10.91,0</ClientRectangle>
+          <Components isList="true" count="0" />
+          <Conditions isList="true" count="0" />
+          <Name>ColumnHeaderBand1</Name>
+          <Page isRef="5" />
+          <Parent isRef="5" />
+        </ColumnHeaderBand1>
+        <GroupHeaderBand1 Ref="17" type="GroupHeaderBand" isKey="true">
+          <Brush>White</Brush>
+          <ClientRectangle>0,2.7,10.91,0.8</ClientRectangle>
+          <Components isList="true" count="5">
+            <Text1 Ref="18" type="Text" isKey="true">
+              <Brush>Black</Brush>
+              <ClientRectangle>0,0.1,10.9,0.3</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial Black,10</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text1</Name>
+              <Page isRef="5" />
+              <Parent isRef="17" />
+              <Text>STAFFS BANK DETAILS</Text>
+              <TextBrush>White</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </Text1>
+            <Text16 Ref="19" type="Text" isKey="true">
+              <Border>All;Black;1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>5.1,0.6,3.1,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial Black,10</Font>
+              <Guid>943ce542c38f4dfbaf214ecb6362bae0</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text16</Name>
+              <Page isRef="5" />
+              <Parent isRef="17" />
+              <Text>Account Name</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Bottom</VertAlignment>
+            </Text16>
+            <Text17 Ref="20" type="Text" isKey="true">
+              <Border>All;Black;1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>8.2,0.6,2.1,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial Black,10</Font>
+              <Guid>1e77649896fa4dceb618f16dd036b473</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text17</Name>
+              <Page isRef="5" />
+              <Parent isRef="17" />
+              <Text>Account Number</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Bottom</VertAlignment>
+            </Text17>
+            <Text2 Ref="21" type="Text" isKey="true">
+              <Border>All;Black;1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.3,0.6,1.4,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial Black,10</Font>
+              <Guid>42c29667fa434e7aacc104bd384ca1d0</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text2</Name>
+              <Page isRef="5" />
+              <Parent isRef="17" />
+              <Text>StaffCode</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Bottom</VertAlignment>
+            </Text2>
+            <Text3 Ref="22" type="Text" isKey="true">
+              <Border>All;Black;1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>1.7,0.6,3.4,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial Black,10</Font>
+              <Guid>9d5708972f3a45a9944441830e105638</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text3</Name>
+              <Page isRef="5" />
+              <Parent isRef="17" />
+              <Text>Bank Name</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Bottom</VertAlignment>
+            </Text3>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Name>GroupHeaderBand1</Name>
+          <Page isRef="5" />
+          <Parent isRef="5" />
+        </GroupHeaderBand1>
+        <DatatblBankDetails Ref="23" type="DataBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <BusinessObjectGuid isNull="true" />
+          <ClientRectangle>0,3.9,10.91,0.3</ClientRectangle>
+          <Components isList="true" count="4">
+            <DatatblBankDetails_BursaryID Ref="24" type="Text" isKey="true">
+              <Border>All;Black;1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.3,0,1.4,0.3</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>DatatblBankDetails_BursaryID</Name>
+              <Page isRef="5" />
+              <Parent isRef="23" />
+              <Text>{tblBankDetails.BursaryID}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <VertAlignment>Center</VertAlignment>
+            </DatatblBankDetails_BursaryID>
+            <DatatblBankDetails_AccountName Ref="25" type="Text" isKey="true">
+              <Border>All;Black;1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>5.1,0,3.1,0.3</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>DatatblBankDetails_AccountName</Name>
+              <Page isRef="5" />
+              <Parent isRef="23" />
+              <Text>{tblBankDetails.AccountName}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <VertAlignment>Center</VertAlignment>
+            </DatatblBankDetails_AccountName>
+            <DatatblBankDetails_AccountNo Ref="26" type="Text" isKey="true">
+              <Border>All;Black;1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>8.2,0,2.1,0.3</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>DatatblBankDetails_AccountNo</Name>
+              <Page isRef="5" />
+              <Parent isRef="23" />
+              <Text>{tblBankDetails.AccountNo}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <VertAlignment>Center</VertAlignment>
+            </DatatblBankDetails_AccountNo>
+            <DatatblBankDetails_BankName Ref="27" type="Text" isKey="true">
+              <Border>All;Black;1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>1.7,0,3.4,0.3</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>DatatblBankDetails_BankName</Name>
+              <Page isRef="5" />
+              <Parent isRef="23" />
+              <Text>{tblBankDetails.BankName}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <VertAlignment>Center</VertAlignment>
+            </DatatblBankDetails_BankName>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <DataSourceName>tblBankDetails</DataSourceName>
+          <Filters isList="true" count="0" />
+          <Name>DatatblBankDetails</Name>
+          <Page isRef="5" />
+          <Parent isRef="5" />
+          <Sort isList="true" count="0" />
+        </DatatblBankDetails>
+        <GroupFooterBand1 Ref="28" type="GroupFooterBand" isKey="true">
+          <Brush>Black</Brush>
+          <ClientRectangle>0,4.6,10.91,0.1</ClientRectangle>
+          <Components isList="true" count="0" />
+          <Conditions isList="true" count="0" />
+          <Name>GroupFooterBand1</Name>
+          <Page isRef="5" />
+          <Parent isRef="5" />
+        </GroupFooterBand1>
+      </Components>
+      <Conditions isList="true" count="0" />
+      <Guid>1fe1d99e7af648f28ba89f67a5fd7fd1</Guid>
+      <Margins>0.39,0.39,0.39,0.39</Margins>
+      <Name>Page1</Name>
+      <Orientation>Landscape</Orientation>
+      <PageHeight>8.27</PageHeight>
+      <PageWidth>11.69</PageWidth>
+      <Report isRef="0" />
+    </Page1>
+  </Pages>
+  <ReferencedAssemblies isList="true" count="8">
+    <value>System.Dll</value>
+    <value>System.Drawing.Dll</value>
+    <value>System.Windows.Forms.Dll</value>
+    <value>System.Data.Dll</value>
+    <value>System.Xml.Dll</value>
+    <value>Stimulsoft.Controls.Dll</value>
+    <value>Stimulsoft.Base.Dll</value>
+    <value>Stimulsoft.Report.Dll</value>
+  </ReferencedAssemblies>
+  <ReportAlias>Report</ReportAlias>
+  <ReportChanged>11/11/2023 11:59:22 PM</ReportChanged>
+  <ReportCreated>9/16/2021 4:54:50 PM</ReportCreated>
+  <ReportFile>C:\Project\PayrollManager\PayrollManager\Report\StaffBank.mrt</ReportFile>
+  <ReportGuid>267cd57bdb7c4aa9aabe01b9c615b8dd</ReportGuid>
+  <ReportName>Report</ReportName>
+  <ReportUnit>Inches</ReportUnit>
+  <ReportVersion>2019.3.1.0</ReportVersion>
+  <Script>using System;
+using System.Drawing;
+using System.Windows.Forms;
+using System.Data;
+using Stimulsoft.Controls;
+using Stimulsoft.Base.Drawing;
+using Stimulsoft.Report;
+using Stimulsoft.Report.Dialogs;
+using Stimulsoft.Report.Components;
+
+namespace Reports
+{
+    
+    public class Report : Stimulsoft.Report.StiReport
+    {
+        
+        public Report()
+        {
+            this.InitializeComponent();
+        }
+        #region StiReport Designer generated code - do not modify
+		#endregion StiReport Designer generated code - do not modify
+    }
+}
+</Script>
+  <ScriptLanguage>CSharp</ScriptLanguage>
+  <Styles isList="true" count="0" />
+</StiSerializer>

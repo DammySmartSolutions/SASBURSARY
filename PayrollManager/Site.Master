@@ -1,0 +1,1421 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="PayrollManager.SiteMaster" %>
+
+
+
+
+
+
+       
+
+
+
+
+   
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>  SASBURSARY| <%: Page.Title %> </title>
+
+
+    <%--<link href="js/DataTables-1.10.18/css/dataTables.bootstrap.css" rel="stylesheet" />
+	<link href="js/DataTables-1.10.18/css/dataTables.jqueryui.min.css" rel="stylesheet" />
+	<link href="js/DataTables-1.10.18/css/dataTables.bootstrap4.min.css" rel="stylesheet" />
+	<link href="js/DataTables-1.10.18/css/dataTables.foundation.min.css" rel="stylesheet" />
+	<link href="js/DataTables-1.10.18/css/dataTables.jqueryui.min.css" rel="stylesheet" />
+	<link href="js/DataTables-1.10.18/css/dataTables.semanticui.min.css" rel="stylesheet" />
+	<link href="js/DataTables-1.10.18/css/jquery.dataTables.min.css" rel="stylesheet" />--%>
+
+    <%--  --%>
+
+
+    
+    <link href="~/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="plugins/fontawesome-free/css/all.min.css">
+    
+    <!-- Ionicons -->
+    <link rel="stylesheet" href="https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css">
+    <!-- Tempusdominus Bootstrap 4 -->
+    <link rel="stylesheet" href="plugins/tempusdominus-bootstrap-4/css/tempusdominus-bootstrap-4.min.css">
+
+    <!-- iCheck -->
+    <link rel="stylesheet" href="plugins/icheck-bootstrap/icheck-bootstrap.min.css">
+    <!-- JQVMap -->
+    <link rel="stylesheet" href="plugins/jqvmap/jqvmap.min.css">
+    <!-- Theme style -->
+    <link rel="stylesheet" href="dist/css/adminlte.min.css">
+    <!-- overlayScrollbars -->
+    <link rel="stylesheet" href="plugins/overlayScrollbars/css/OverlayScrollbars.min.css">
+    <!-- Daterange picker -->
+    <link rel="stylesheet" href="plugins/daterangepicker/daterangepicker.css">
+    <!-- summernote -->
+    <link rel="stylesheet" href="plugins/summernote/summernote-bs4.min.css">
+
+
+
+    
+   <%-- DataTable styling--%>
+
+
+  <!-- Font Awesome -->
+  <!-- DataTables -->
+  <link rel="stylesheet" href="plugins/datatables-bs4/css/dataTables.bootstrap4.min.css">
+  <link rel="stylesheet" href="plugins/datatables-responsive/css/responsive.bootstrap4.min.css">
+  <link rel="stylesheet" href="plugins/datatables-buttons/css/buttons.bootstrap4.min.css">
+  <!-- Theme style -->
+
+
+    <%--End of the styling--%>
+
+
+</head>
+<body class="hold-transition sidebar-mini layout-fixed">
+<form id="mainform" runat="server" class="was-validated">
+   
+    <div class="wrapper">
+       
+        <!-- Preloader -->
+        <div class="preloader flex-column justify-content-center align-items-center">
+            <img class="animation__shake" src="images/Bursary.png" alt="SASBURSARY" height="100" width="100">
+            
+             <br />
+            <div class="moving-text" style="color:blue">...............Please Wait Loading.........</div>
+        </div>
+
+
+        <style>
+
+            @keyframes slide {
+                  0% {
+                    transform: translateX(-100%);
+                  }
+                  100% {
+                    transform: translateX(100%);
+                  }
+                }
+
+                .moving-text {
+                  animation: slide 5s linear infinite;
+                  white-space: nowrap; /* Prevent text from wrapping */
+                  overflow: hidden; /* Hide overflowing text */
+                  color:blue;
+                  font-size:x-large;
+                  font-weight:bolder;
+                }
+
+
+
+        </style>
+
+
+
+
+
+
+
+        <!-- Navbar -->
+        <nav class="main-header navbar navbar-expand navbar-white navbar-light" style="background-color:blue">
+            <!-- Left navbar links -->
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" data-widget="pushmenu" href="#" role="button"><i class="fas fa-bars" style="color:white"></i></a>
+                </li>
+                <li class="nav-item d-none d-sm-inline-block">
+<%--                    <p class="font-20 font-weight-bolder" style="color: blue; font-size:large;">Welcome to Result Processing Management System</p>--%>
+                    <p class="font-20 font-weight-bolder" style="color: white; font-size:large;"><asp:Label runat="server" id="lblwelcome" Text="BURSARY MANAGEMENT SYSTEM" ForeColor="White" Font-Bold="true" Font-Size="Larger"></asp:Label></p>
+
+
+                </li>
+                <li class="nav-item d-none d-sm-inline-block">
+                    <a href="#" class="nav-link"></a>
+                </li>
+            </ul>
+
+            <!-- Right navbar links -->
+            <ul class="navbar-nav ml-auto">
+                <!-- Navbar Search -->
+                <li class="nav-item">
+                    <a class="nav-link" data-widget="navbar-search" href="#" role="button">
+                        <i class="fas fa-search"></i>
+                    </a>
+                    <div class="navbar-search-block">
+<%--                        <form class="form-inline">--%>
+                        <div class="form-inline">
+                            <div class="input-group input-group-sm">
+                                <input class="form-control form-control-navbar" type="search" placeholder="Search" aria-label="Search">
+                                <div class="input-group-append">
+                                    <button class="btn btn-navbar" type="submit">
+                                        <i class="fas fa-search"></i>
+                                    </button>
+                                    <button class="btn btn-navbar" type="button" data-widget="navbar-search">
+                                        <i class="fas fa-times"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- Messages Dropdown Menu -->
+                <li class="nav-item dropdown"><%--<a class="nav-link" data-toggle="dropdown" href="#">
+                    <i class="far fa-comments"></i>
+                    <span class="badge badge-danger navbar-badge">3</span>
+                </a>--%>
+                    <div class="dropdown-menu dropdown-menu-lg dropdown-menu-right">
+                        <a href="#" class="dropdown-item">
+                            <!-- Message Start -->
+                            <div class="media">
+                                <img src="dist/img/user1-128x128.jpg" alt="User Avatar" class="img-size-50 mr-3 img-circle">
+                                <div class="media-body">
+                                    <h3 class="dropdown-item-title">Brad Diesel
+                                        <span class="float-right text-sm text-danger"><i class="fas fa-star"></i></span>
+                                    </h3>
+                                    <p class="text-sm">Call me whenever you can...</p>
+                                    <p class="text-sm text-muted"><i class="far fa-clock mr-1"></i>4 Hours Ago</p>
+                                </div>
+                            </div>
+                            <!-- Message End -->
+                        </a>
+                        <div class="dropdown-divider"></div>
+                        <a href="#" class="dropdown-item">
+                            <!-- Message Start -->
+                            <div class="media">
+                                <img src="dist/img/user8-128x128.jpg" alt="User Avatar" class="img-size-50 img-circle mr-3">
+                                <div class="media-body">
+                                    <h3 class="dropdown-item-title">John Pierce
+                                        <span class="float-right text-sm text-muted"><i class="fas fa-star"></i></span>
+                                    </h3>
+                                    <p class="text-sm">I got your message bro</p>
+                                    <p class="text-sm text-muted"><i class="far fa-clock mr-1"></i>4 Hours Ago</p>
+                                </div>
+                            </div>
+                            <!-- Message End -->
+                        </a>
+                        <div class="dropdown-divider"></div>
+                        <a href="#" class="dropdown-item">
+                            <!-- Message Start -->
+                            <div class="media">
+                                <img src="dist/img/user3-128x128.jpg" alt="User Avatar" class="img-size-50 img-circle mr-3">
+                                <div class="media-body">
+                                    <h3 class="dropdown-item-title">Nora Silvester
+                                        <span class="float-right text-sm text-warning"><i class="fas fa-star"></i></span>
+                                    </h3>
+                                    <p class="text-sm">The subject goes here</p>
+                                    <p class="text-sm text-muted"><i class="far fa-clock mr-1"></i>4 Hours Ago</p>
+                                </div>
+                            </div>
+                            <!-- Message End -->
+                        </a>
+                        <div class="dropdown-divider"></div>
+                        <a href="#" class="dropdown-item dropdown-footer">See All Messages</a>
+                    </div>
+                </li>
+                <!-- Notifications Dropdown Menu -->
+                <li class="nav-item dropdown"><%--<a class="nav-link" data-toggle="dropdown" href="#">
+                    <i class="far fa-bell"></i>
+                    <span class="badge badge-warning navbar-badge">15</span>
+                </a>--%>
+                    <div class="dropdown-menu dropdown-menu-lg dropdown-menu-right">
+                        <span class="dropdown-item dropdown-header">15 Notifications</span>
+                        <div class="dropdown-divider"></div>
+                        <a href="#" class="dropdown-item">
+                            <i class="fas fa-envelope mr-2"></i>4 new messages
+                            <span class="float-right text-muted text-sm">3 mins</span>
+                        </a>
+                        <div class="dropdown-divider"></div>
+                        <a href="#" class="dropdown-item">
+                            <i class="fas fa-users mr-2"></i>8 friend requests
+                            <span class="float-right text-muted text-sm">12 hours</span>
+                        </a>
+                        <div class="dropdown-divider"></div>
+                        <a href="#" class="dropdown-item">
+                            <i class="fas fa-file mr-2"></i>3 new reports
+                            <span class="float-right text-muted text-sm">2 days</span>
+                        </a>
+                        <div class="dropdown-divider"></div>
+                        <a href="#" class="dropdown-item dropdown-footer">See All Notifications</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" data-widget="fullscreen" href="#" role="button">
+                        <i class="fas fa-expand-arrows-alt"></i>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" data-widget="control-sidebar" data-controlsidebar-slide="true" href="#" role="button">
+                        <i class="fas fa-th-large"></i>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        <!-- /.navbar -->
+        <!-- Main Sidebar Container -->
+        <aside class="main-sidebar sidebar-dark-primary elevation-4" style="background-color:white">
+            <!-- Brand Logo -->
+            <a href="Dashboard.aspx" class="brand-link">
+            
+                <img src="images/Bursary.png"  alt="SASBURSARY" class="brand-image img-circle elevation-3" style="opacity: .8">
+                <span class="brand-text font-weight-light" style="color:blue">SASBURSARY</span>
+            </a>
+           
+            <!-- Sidebar -->
+            <div class="sidebar">
+                <!-- Sidebar user panel (optional) -->
+                <div class="user-panel mt-3 pb-3 mb-3 d-flex">
+                    <div class="image">
+<%--                        <img src="dist/img/user2-160x160.jpg" class="img-circle elevation-2" alt="User Image">--%>
+                    </div>
+                    <div class="info">
+                        <a href="Dashboard.aspx" class="d-block" style="color:blue"> SASBURSARY</a>
+                    </div>
+                </div>
+
+                <!-- SidebarSearch Form -->
+                <div class="form-inline" style="background-color:blue">
+                    <div class="input-group" data-widget="sidebar-search" style="color:white">
+                        <input class="form-control form-control-sidebar" type="search" placeholder="Search" aria-label="Search">
+                        <div class="input-group-append">
+                            <button class="btn btn-sidebar">
+                                <i class="fas fa-search fa-fw"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar Menu -->
+                <nav class="mt-2" style="height:auto">
+                    <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
+                        <!-- Add icons to the links using the .nav-icon class
+         with font-awesome or any other icon font library -->
+                       <%-- <li class="nav-item menu-open">--%>
+
+
+                        <li class="nav-item"><%--<a href="#" class="nav-link active">--%>
+                            <a href="#" class="nav-link" id="mnuappsettings" runat="server" style="color:blue">
+                                <i class="nav-icon fas fa-tachometer-alt"></i>
+                                <p style="color:blue">
+                                    General  Settings
+                                    <i class="right fas fa-angle-left"></i>
+                                </p>
+                            </a>
+                            <ul class="nav nav-treeview">
+                                <li class="nav-item">
+
+                                    <a href="SchoolDetail.aspx" class="nav-link active" runat="server" id="schdetaillistid" style="color:black" visible="false">
+                                        <i class="fas fa-university nav-icon"></i>
+                                        <p>Institution</p>
+                                    </a>
+                                </li>
+
+                              
+
+                                <li class="nav-item">
+                                    <a href="Faculty.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-school nav-icon" style="color:black"></i>
+                                        <p style="color:black">Faculty/College</p>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="Department.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-building nav-icon" style="color:black"></i>
+                                        <p style="color:black">Departments</p>
+                                    </a>
+                                </li>
+
+
+                                <li class="nav-item">
+                                    <a href="Unit.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-award nav-icon" style="color:black"></i>
+                                        <p style="color:black">UNIT</p>
+                                    </a>
+                                </li>
+
+
+                             <li class="nav-item">
+                                    <a href="AccountingPoint.aspx" class="nav-link" style="color:black">
+                                        <i class="	fas fa-times nav-icon" style="color: black"></i>
+                                        <p style="color:black">Accounting Point</p>
+                                    </a>
+                                </li>
+                                <li class="nav-item" style="display:none">
+                                    <a href="AccountingUnit.aspx" class="nav-link" style="color:black">
+                                        <i class="far fa-calendar nav-icon" style="color:black"></i>
+                                        <p>Accounting Unit</p>
+                                    </a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a href="CreateUser.aspx" class="nav-link" style="color:black" runat="server" id="CreateUser" visible="false">
+                                        <i class="fas fa-edit nav-icon" style="color:black"></i>
+                                        <p style="color:black">CREATE USERS</p>
+                                    </a>
+                                </li>
+
+
+                                  <li class="nav-item">
+                                    <a href="CreateAdminUser.aspx" class="nav-link" style="color:black" runat="server" visible="false" id="CreateAdmin">
+                                        <i class="fas fa-edit nav-icon" style="color:black"></i>
+                                        <p style="color:black">CREATE ADMIN USERS</p>
+                                    </a>
+                                </li>
+
+                                
+
+                                <li class="nav-item">
+                                    <a href="EmailConfig.aspx" class="nav-link" style="color:black">
+                                        <i class="fa fa-arrow-right nav-icon" style="color:black"></i>
+                                        <p style="color:black">Email Configuration</p>
+                                    </a>
+                                </li>
+
+                            </ul></li>
+                     
+
+                        <li class="nav-item">
+                            <a href="#" class="nav-link"  id="mnuothersettings"  runat="server" style="color:blue">
+                                <i class="nav-icon fas fa-cogs"></i>
+                                <p style="color:blue">
+                                    Account Setup
+                                    <i class="fas fa-angle-left right"></i>
+                                    <span class="badge badge-info right"></span>
+                                </p>
+                            </a>
+                            <ul class="nav nav-treeview">
+
+                                <li class="nav-item">
+                                    <a href="AccountingYear.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-exclamation-triangle nav-icon" style="color:black"></i>
+                                        <p style="color:black">Accounting Year </p>
+                                    </a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a href="TaxTypes.aspx" class="nav-link" style="color:black">
+                                        <i class="	fas fa-transgender-alt nav-icon" style="color:black"></i>
+                                        <p style="color:black">Deduction Types </p>
+                                    </a>
+                                </li>
+                               
+                                
+                              
+
+                                <li class="nav-item">
+                                    <a href="RevenueUploadTemplate.aspx" class="nav-link" id="mnuSetupRoles" runat="server" style="color:black">
+                                        <i class="fas fa-key nav-icon" style="color:black"></i>
+                                        <p style="color:black">Revenue Upload Template</p>
+                                    </a>
+                                </li>
+
+                                 <li class="nav-item">
+                                    <a href="ChartofAccountHeading.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-folder nav-icon" style="color:black"></i>
+                                        <p style="color:black">Chart of Account Category</p>
+                                    </a>
+                                </li>
+
+
+
+
+                                <li class="nav-item">
+                                    <a href="ChartofAccount.aspx" class="nav-link" runat="server" id="setupStaff" style="color:black">
+                                        <i class="fas fa-users nav-icon" style="color:black"></i>
+                                        <p style="color:black">Chart of Account</p>
+                                    </a>
+                                </li>
+                              
+
+                                <li class="nav-item">
+                                    <a href="UploadChartofAccount.aspx" class="nav-link"  runat="server" id="setupcurriculum" style="color:black">
+                                        <i class="fas fa-address-book nav-icon" style="color:black"></i>
+                                        <p style="color:black">Upload Chart of Account</p>
+                                    </a>
+                                </li>
+
+                                 <li class="nav-item">
+                                    <a href="BankName.aspx" class="nav-link"  runat="server" id="setupCourseAllocation" style="color:black">
+                                        <i class="fas fa-address-book nav-icon" style="color:black"></i>
+                                        <p style="color:black">Setup Bank Name</p>
+                                    </a>
+                                </li>
+
+
+                                <li class="nav-item">
+                                    <a href="BankAccountDetails.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-download nav-icon" style="color:black"></i>
+                                        <p style="color:black">Setup Bank Details</p>
+                                    </a>
+                                </li>
+
+
+                                <li class="nav-item">
+                                    <a href="ModeofPayment.aspx" class="nav-link" id="failedupload" runat="server" style="color:black">
+                                        <i class="fas fa-poll nav-icon" style="color: black"></i>
+                                        <p style="color:black">Mode of Payment</p>
+                                    </a>
+                                </li>
+
+
+                                 <li class="nav-item">
+                                    <a href="NatureofPayment.aspx" class="nav-link" id="mnuviewResult" runat="server"  style="color:black">
+                                        <i class="fas fa-poll nav-icon" style="color:black"></i>
+                                        <p style="color:black">Nature of Payment</p>
+                                    </a>
+                                </li>
+
+                                 <li class="nav-item">
+                                    <a href="RequisitionType.aspx" class="nav-link" id="ProcResult" runat="server" style="color:black">
+                                         <i class="fas fa-poll nav-icon" style="color:black"></i>
+                                        <p style="color:black">Requisition Type</p>
+                                    </a>
+                                </li>
+
+
+
+
+                                
+
+
+                            </ul>
+                        </li>
+
+
+
+
+
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" runat="server" id="setup"  style="color:blue">
+                                <i class="nav-icon fas fa-chart-pie"></i>
+                                <p style="color:blue">
+                                    Payroll Setup
+                                    <i class="right fas fa-angle-left"></i>
+                                </p>
+                            </a>
+                            <ul class="nav nav-treeview">
+                                <li class="nav-item">
+                                    <a href="StaffType.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-chalkboard nav-icon" style="color: black"></i>
+                                        <p style="color:black">Staff Type</p>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="StaffTypeUnit.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clipboard nav-icon" style="color: black"></i>
+                                        <p style="color:black">Staff Type Class</p>
+                                    </a>
+                                </li>
+
+
+                                  <li class="nav-item">
+                                    <a href="EmployeeClass.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-dice-d6 nav-icon" style="color: black"></i>
+                                        <p style="color:black">Staff Status</p>
+                                    </a>
+                                </li>
+
+
+                              
+
+                                 <li class="nav-item">
+                                    <a href="StaffDesignation.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-address-book nav-icon" style="color:black"></i>
+                                        <p style="color:black">Staff Designation</p>
+                                    </a>
+                                </li>
+
+                                
+                                   
+
+                                 <li class="nav-item">
+                                    <a href="JobStatus.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-download nav-icon" style="color:black"></i>
+                                        <p style="color:black">Job Status</p>
+                                    </a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a href="SalaryGroup.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-poll nav-icon" style="color:black"></i>
+                                        <p style="color:black">Salary Group</p>
+                                    </a>
+                                </li>
+
+                                 <li class="nav-item">
+                                    <a href="PensionFundAdmin.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-poll nav-icon" style="color:black"></i>
+                                        <p style="color:black">Pension Fund Administrator</p>
+                                    </a>
+                                </li>
+
+
+                                  <li class="nav-item">
+                                    <a href="PaymentType.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-poll nav-icon" style="color:black"></i>
+                                        <p style="color:black">Payment Type</p>
+                                    </a>
+                                </li>
+                                
+                              
+                                
+                               
+
+                                
+                             <li class="nav-item">
+                                    <a href="Allowance.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-poll nav-icon" style="color:black"></i>
+                                        <p style="color:black">Allowance</p>
+                                    </a>
+                                </li>
+
+                                
+
+                                    
+                          
+
+
+
+                                 <li class="nav-item">
+                                    <a href="Deduction.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-poll nav-icon" style="color:black"></i>
+                                        <p style="color:black">Deduction</p>
+                                    </a>
+                                </li>
+
+
+                                    <li class="nav-item">
+                                    <a href="SalaryScale.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-poll nav-icon" style="color:black"></i>
+                                        <p style="color:black">Salary Scale</p>
+                                    </a>
+                                </li>
+
+
+
+
+                                    <li class="nav-item">
+                                    <a href="AllowanceSelection.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-poll nav-icon" style="color:black"></i>
+                                        <p style="color:black">Allowance Scale</p>
+                                    </a>
+                                </li>
+
+                                    <li class="nav-item">
+                                    <a href="DeductionSelection.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-poll nav-icon" style="color:black"></i>
+                                        <p style="color:black">Deduction Scale</p>
+                                    </a>
+                                </li>
+
+                            </ul>
+                        </li>
+
+
+                        
+                         <li class="nav-item">
+                            <a href="#" class="nav-link" runat="server" id="A1"  style="color:blue" >
+                                <i class="nav-icon fas fa-edit"></i>
+                                <p style="color:blue">
+                            Budget/Vote
+                                    <i class="fas fa-angle-left right"></i>
+                                </p>
+                            </a>
+                            <ul class="nav nav-treeview">
+                                <li class="nav-item">
+                                    <a href="BudgetYear.aspx" class="nav-link" style="color:black"> 
+                                        <i class="	fas fa-paragraph nav-icon" style="color:black"></i>
+                                        <p style="color:black">Budget Year</p>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="BudgetCategory.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Budget Category</p>
+                                    </a>
+                                </li>
+                               
+                                   <li class="nav-item">
+                                    <a href="FacultyBudgetCode.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Faculty Budget Code</p>
+                                    </a>
+                                </li>
+
+
+                                 <li class="nav-item">
+                                    <a href="DeptBudgetCode.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Department/Unit Budget Code</p>
+                                    </a>
+                                </li>
+
+
+
+                                 <li class="nav-item">
+                                    <a href="BudgetSetup.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Budget Setup</p>
+                                    </a>
+                                </li>
+
+
+                                    <li class="nav-item">
+                                    <a href="BudgetDetailsExpenditure.aspx" class="nav-link" style="color:black; display:none" >
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Budget Details/Expenditure</p>
+                                    </a>
+                                </li>
+
+                                    <li class="nav-item">
+                                    <a href="VoteBook.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Vote Book</p>
+                                    </a>
+                                </li>
+
+                                 <li class="nav-item">
+                                    <a href="PrintBudget.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Print Budget</p>
+                                    </a>
+                                </li>
+                           
+
+                                
+                            </ul>
+                        </li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" runat="server" id="LecturerModule"   style="color:blue">
+                                <i class="nav-icon fas fa-tree"></i>
+                                <p style="color:blue">
+                                  Batch Payroll Upload
+                                    <i class="fas fa-angle-left right"></i>
+                                </p>
+                            </a>
+                            <ul class="nav nav-treeview">
+                                <li class="nav-item">
+                                    <a href="FacultyUpload.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Faculty Upload</p>
+                                    </a>
+                                </li>
+                               
+                              
+                                <li class="nav-item">
+                                    <a href="DeptUpload.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Department Upload</p>
+                                    </a>
+                                </li>
+
+
+
+
+                                  <li class="nav-item">
+                                    <a href="UnitUpload.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Unit Upload</p>
+                                    </a>
+                                </li>
+
+                                
+                                  <li class="nav-item">
+                                    <a href="BankDetailsUpload.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Bank Details Upload</p>
+                                    </a>
+                                </li>
+
+
+
+                                <li class="nav-item">
+                                    <a href="StaffDesignationUpload.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Staff Designation Upload</p>
+                                    </a>
+                                </li>
+
+
+                                 <li class="nav-item">
+                                    <a href="AllowanceUpload.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Allowances Upload</p>
+                                    </a>
+                                </li>
+                                
+
+
+                                 <li class="nav-item">
+                                    <a href="DeductionUpload.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Deductions Upload</p>
+                                    </a>
+                                </li>
+                                
+
+
+
+                                  <li class="nav-item">
+                                    <a href="SalaryScaleUpload.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Salary Scale Upload</p>
+                                    </a>
+                                </li>
+                                
+                               <li class="nav-item">
+                                    <a href="AllowanceScaleUpload.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Allowance Scale Upload</p>
+                                    </a>
+                                </li>
+                                
+
+
+                                 <li class="nav-item">
+                                    <a href="DeductionScaleUpload.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Deduction Scale Upload</p>
+                                    </a>
+                                </li>
+
+
+                                 <li class="nav-item">
+                                    <a href="EmployeeDataUpload.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Employee Data Upload</p>
+                                    </a>
+                                </li>
+
+
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" runat="server" id="employeetab"  style="color:blue" >
+                                <i class="nav-icon fas fa-edit"></i>
+                                <p style="color:blue">
+                                    Employee Management
+                                    <i class="fas fa-angle-left right"></i>
+                                </p>
+                            </a>
+                            <ul class="nav nav-treeview">
+                                <li class="nav-item">
+                                    <a href="EmployeeTab.aspx" class="nav-link" style="color:black"> 
+                                        <i class="	fas fa-paragraph nav-icon" style="color:black"></i>
+                                        <p style="color:black">Capture Employee</p>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="EmployeeList.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Employee List</p>
+                                    </a>
+                                </li>
+                               
+                                   <li class="nav-item">
+                                    <a href="rptEmployeelistbyDate.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Employee List by Date</p>
+                                    </a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a href="rptTerminationList.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Termination List</p>
+                                    </a>
+                                </li>
+
+
+                                
+                            </ul>
+                        </li>
+
+
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" runat="server" id="Salary" style="color:blue">
+                                <i class="nav-icon 	fas fa-bold"></i>
+                                <p style="color:blue">
+                                    Capture Salary
+                                    <i class="fas fa-angle-left right"></i>
+                                </p>
+                            </a>
+                            <ul class="nav nav-treeview">
+                                <li class="nav-item">
+                                    <a href="CaptureSalary.aspx" class="nav-link" style="color:black">
+                                        <i class="	fas fa-paragraph nav-icon" style="color: black"></i>
+                                        <p style="color:black">Allowance & Deduction</p>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="Pension_and_TaxRelief.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Pension & Tax Relief</p>
+                                    </a>
+                                </li>
+                               
+
+
+                                <li class="nav-item">
+                                    <a href="TaxCalculator_and_NetPay.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Tax Calculator & Net Pay</p> 
+                                    </a>
+                                </li>
+
+                                
+                                  <li class="nav-item">
+                                    <a href="StaffAllowanceUpload.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Allowance Upload</p> 
+                                    </a>
+                                </li>
+
+
+
+                                 <li class="nav-item">
+                                    <a href="StaffDeductionUpload.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Deduction Upload</p> 
+                                    </a>
+                                </li>
+
+
+                                 <li class="nav-item">
+                                    <a href="StaffPensionUpload.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Pension Upload</p> 
+                                    </a>
+                                </li>
+
+
+                                   <li class="nav-item">
+                                    <a href="StaffTaxUpload.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Tax Upload</p> 
+                                    </a>
+                                </li>
+
+                                 <li class="nav-item">
+                                    <a href="StaffNetPay.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Netpay Upload</p> 
+                                    </a>
+                                </li>
+
+                            </ul>
+                        </li>
+
+
+                        
+                         <li class="nav-item">
+                            <a href="#" class="nav-link" runat="server" id="payroll"  style="color:blue" >
+                                <i class="nav-icon fas fa-edit"></i>
+                                <p style="color:blue">
+                                 Manage Payroll
+                                    <i class="fas fa-angle-left right"></i>
+                                </p>
+                            </a>
+                            <ul class="nav nav-treeview">
+                                <li class="nav-item">
+                                    <a href="CreatePayroll.aspx" class="nav-link" style="color:black"> 
+                                        <i class="	fas fa-paragraph nav-icon" style="color:black"></i>
+                                        <p style="color:black">Create Payroll</p>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="PayrollList.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Payroll List</p>
+                                    </a>
+                                </li>
+                               
+                                   <li class="nav-item">
+                                    <a href="SendEmail.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Send Payslip via Email</p>
+                                    </a>
+                                </li>
+
+                           
+
+                                
+                            </ul>
+                        </li>
+
+
+
+
+
+                         <li class="nav-item">
+                            <a href="#" class="nav-link" runat="server" id="report"  style="color:blue" >
+                                <i class="nav-icon fas fa-edit"></i>
+                                <p style="color:blue">
+                              Payroll Report
+                                    <i class="fas fa-angle-left right"></i>
+                                </p>
+                            </a>
+                            <ul class="nav nav-treeview">
+                                <li class="nav-item">
+                                    <a href="ViewPayroll.aspx" class="nav-link" style="color:black"> 
+                                        <i class="	fas fa-paragraph nav-icon" style="color:black"></i>
+                                        <p style="color:black">Payslip</p>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="ViewPrintPayroll.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Payroll</p>
+                                    </a>
+                                </li>
+                               
+                                   <li class="nav-item">
+                                    <a href="ViewStaffBank.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Staff Bank</p>
+                                    </a>
+                                </li>
+
+
+                                 <li class="nav-item">
+                                    <a href="ViewStaffPension.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Staff PFA</p>
+                                    </a>
+                                </li>
+
+
+
+                                 <li class="nav-item">
+                                    <a href="rptPendingList.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Pending List</p>
+                                    </a>
+                                </li>
+
+
+                                    <li class="nav-item">
+                                    <a href="rptDeductionList.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Deduction List</p>
+                                    </a>
+                                </li>
+
+                                    <li class="nav-item">
+                                    <a href="rptPensionList.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Pension List</p>
+                                    </a>
+                                </li>
+
+                                
+                           
+
+                                
+                            </ul>
+                        </li>
+
+
+
+
+
+
+
+                          <li class="nav-item">
+                            <a href="#" class="nav-link" runat="server" id="A4"   style="color:blue">
+                                <i class="nav-icon fas fa-tree"></i>
+                                <p style="color:blue">
+                              Revenue
+                                    <i class="fas fa-angle-left right"></i>
+                                </p>
+                            </a>
+                            <ul class="nav nav-treeview">
+                                <li class="nav-item">
+                                    <a href="UploadStudentPayment.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Upload Student Payment</p>
+                                    </a>
+                                </li>
+                               
+                              
+                               
+                              
+
+
+                            </ul>
+                        </li>
+
+
+
+
+                         <li class="nav-item">
+                            <a href="#" class="nav-link" runat="server" id="A3"   style="color:blue">
+                                <i class="nav-icon fas fa-tree"></i>
+                                <p style="color:blue">
+                                Manage Vendors and Invoice
+                                    <i class="fas fa-angle-left right"></i>
+                                </p>
+                            </a>
+                            <ul class="nav nav-treeview">
+
+
+                                 <li class="nav-item">
+                                    <a href="VendorRegistration.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Vendor Registration</p>
+                                    </a>
+                                </li>
+                                
+
+
+                                 <li class="nav-item">
+                                    <a href="LocalPurchaseOrder.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Local Purchase Order</p>
+                                    </a>
+                                </li>
+
+
+                                <li class="nav-item">
+                                    <a href="InvoiceRegistration.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Invoice Registration </p>
+                                    </a>
+                                </li>
+                               
+                              
+                                <li class="nav-item">
+                                    <a href="InvoiceCoding.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Invoice Coding</p>
+                                    </a>
+                                </li>
+
+
+
+
+                                  <li class="nav-item">
+                                    <a href="InvoiceCodingFinalApproval.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Invoice Coding Final Approval</p>
+                                    </a>
+                                </li>
+
+                                
+                                  <li class="nav-item">
+                                    <a href="PaymentVoucher.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Payment Voucher </p>
+                                    </a>
+                                </li>
+
+
+
+                                <li class="nav-item">
+                                    <a href="ContractRegistrationDetails.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Contract Registration</p>
+                                    </a>
+                                </li>
+
+
+                                 <li class="nav-item">
+                                    <a href="FrmRemittanceProcessing.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Remittance Processing</p>
+                                    </a>
+                                </li>
+                                
+
+
+                                 <li class="nav-item">
+                                    <a href="CreditorPaymentProcessing.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Creditor Payment Processing</p>
+                                    </a>
+                                </li>
+                                
+
+
+
+                                  <li class="nav-item">
+                                    <a href="ContractorAdvanceInvoiceRegistration.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Contractor Advance Invoice Registration</p>
+                                    </a>
+                                </li>
+                                
+                              
+
+                              
+
+
+                            </ul>
+                        </li>
+
+
+
+
+
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" runat="server" id="A2"  style="color:blue" >
+                                <i class="nav-icon fas fa-edit"></i>
+                                <p style="color:blue">
+                        Expenditure Payment Voucher
+                                    <i class="fas fa-angle-left right"></i>
+                                </p>
+                            </a>
+                            <ul class="nav nav-treeview">
+                                <li class="nav-item">
+                                    <a href="GeneralExpCommitmentPaymentVoucher.aspx" class="nav-link" style="color:black"> 
+                                        <i class="	fas fa-paragraph nav-icon" style="color:black"></i>
+                                        <p style="color:black">Expenditure Commitment and Payment Voucher</p>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="ContractorPaymentProcessing.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Contractor Payment  Processing</p>
+                                    </a>
+                                </li>
+                               
+                                   <li class="nav-item">
+                                    <a href="ContractorPaymentApproval.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Contractor Payment  Approval</p>
+                                    </a>
+                                </li>
+
+
+                                 <li class="nav-item">
+                                    <a href="BudgetCommitmentProcessing.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-pen-nib nav-icon" style="color:black"></i>
+                                        <p style="color:black">Budget Commitment  Processing</p>
+                                    </a>
+                                </li>
+
+
+
+                                 
+                                
+                            </ul>
+                        </li>
+
+
+
+
+
+
+
+
+
+
+                       
+
+
+
+                        
+                      
+
+
+
+
+                         <li class="nav-item">
+                            <a href="#" class="nav-link" runat="server" id="Audit"   style="color:blue">
+                                <i class="nav-icon fas fa-tree"></i>
+                                <p style="color:blue">
+                             Audit Management
+                                    <i class="fas fa-angle-left right"></i>
+                                </p>
+                            </a>
+                            <ul class="nav nav-treeview">
+                                <li class="nav-item">
+                                    <a href="InvoiceClearance.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Invoice Clearance</p>
+                                    </a>
+                                </li>
+                               
+                              
+
+                                 <li class="nav-item">
+                                    <a href="CashAdvanceClearance.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Cash Advance Clearance</p>
+                                    </a>
+                                </li>
+
+                                   <li class="nav-item">
+                                    <a href="AuditedClearAdvance.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">Audited Cleared Advances</p>
+                                    </a>
+                                </li>
+                               
+
+                                 <li class="nav-item">
+                                    <a href="AllAdvancesReceived.aspx" class="nav-link" style="color:black">
+                                        <i class="fas fa-clone nav-icon" style="color:black"></i>
+                                        <p style="color:black">All Advances Received</p>
+                                    </a>
+                                </li>
+                               
+                              
+
+
+                            </ul>
+                        </li>
+
+
+
+
+
+
+
+
+                            <li class="nav-item">
+                            <a href="LoginPage.aspx" class="nav-link" runat="server" id="logout" style="color:blue">
+                                <i class="nav-icon fas fa-tree"></i>
+                                <p style="color:blue">
+                                  Logout
+                                    <i class="fas fa-angle-left right"></i>
+                                </p>
+                            </a>
+                                </li>
+                            
+                        
+                      
+                       
+
+
+
+                     
+                    </ul>
+                </nav>
+                <!-- /.sidebar-menu -->
+            </div>
+            <!-- /.sidebar -->
+        </aside>
+
+    
+
+        <!-- Control Sidebar -->
+        <aside class="control-sidebar control-sidebar-dark">
+            <!-- Control sidebar content goes here -->
+        </aside>
+        <!-- /.control-sidebar -->
+    </div>
+
+
+
+
+
+    <div class="container body-content" style="max-width: 2000px">
+        <asp:ContentPlaceHolder ID="MainContent" runat="server">
+        </asp:ContentPlaceHolder>
+        <hr />
+        <footer class="main-footer">
+
+            <p style="color: blue">&copy; <%= DateTime.Now.Year%> BURSARY MANAGEMENT SYSTEM <a style="color: blue" href="#" target="_blank"></a></p>
+
+              <%-- <p style="color: darkblue">&copy; <%= DateTime.Now.Year%> Result Processing Management System | Developed by <a style="color: #FF0000" href="#" target="_blank">#</a></p>--%>
+
+            <%--                &copy; <%=DateTime.Now.Year %> Result Processing Management System All rights reserved | Developed by <a href="https://oouagoiwoye.edu.ng">OOU-ICT</a>--%>
+        </footer>
+    </div>
+
+ 
+
+
+
+
+
+    <script src="plugins/jquery/jquery.min.js"></script>
+    <!-- jQuery UI 1.11.4 -->
+
+
+    <!-- DataTables  & Plugins -->
+<script src="plugins/datatables/jquery.dataTables.min.js"></script>
+<script src="plugins/datatables-bs4/js/dataTables.bootstrap4.min.js"></script>
+<script src="plugins/datatables-responsive/js/dataTables.responsive.min.js"></script>
+<script src="plugins/datatables-responsive/js/responsive.bootstrap4.min.js"></script>
+<script src="plugins/datatables-buttons/js/dataTables.buttons.min.js"></script>
+<script src="plugins/datatables-buttons/js/buttons.bootstrap4.min.js"></script>
+<script src="plugins/jszip/jszip.min.js"></script>
+<script src="plugins/pdfmake/pdfmake.min.js"></script>
+<script src="plugins/pdfmake/vfs_fonts.js"></script>
+<script src="plugins/datatables-buttons/js/buttons.html5.min.js"></script>
+<script src="plugins/datatables-buttons/js/buttons.print.min.js"></script>
+<script src="plugins/datatables-buttons/js/buttons.colVis.min.js"></script>
+
+
+
+
+
+
+
+
+    <script src="plugins/jquery-ui/jquery-ui.min.js"></script>
+    <!-- Resolve conflict in jQuery UI tooltip with Bootstrap tooltip -->
+    <script>
+        $.widget.bridge('uibutton', $.ui.button)
+    </script>
+    <!-- Bootstrap 4 -->
+    <script src="plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!-- ChartJS -->
+    <script src="plugins/chart.js/Chart.min.js"></script>
+    <!-- Sparkline -->
+    <script src="plugins/sparklines/sparkline.js"></script>
+    <!-- JQVMap -->
+    <script src="plugins/jqvmap/jquery.vmap.min.js"></script>
+    <script src="plugins/jqvmap/maps/jquery.vmap.usa.js"></script>
+    <!-- jQuery Knob Chart -->
+    <script src="plugins/jquery-knob/jquery.knob.min.js"></script>
+    <!-- daterangepicker -->
+    <script src="plugins/moment/moment.min.js"></script>
+    <script src="plugins/daterangepicker/daterangepicker.js"></script>
+    <!-- Tempusdominus Bootstrap 4 -->
+    <script src="plugins/tempusdominus-bootstrap-4/js/tempusdominus-bootstrap-4.min.js"></script>
+    <!-- Summernote -->
+    <script src="plugins/summernote/summernote-bs4.min.js"></script>
+    <!-- overlayScrollbars -->
+    <script src="plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js"></script>
+    <!-- AdminLTE App -->
+    <script src="dist/js/adminlte.js"></script>
+    <!-- AdminLTE for demo purposes -->
+    <script src="dist/js/demo.js"></script>
+    <!-- AdminLTE dashboard demo (This is only for demo purposes) -->
+          <%--  <script src="dist/js/pages/dashboard.js"></script>--%>
+
+<%--  
+<script src="~/plugins/sparklines/sparkline.js"></script>
+<script src="~/dist/js/adminlte.min.js"></script>
+<script src="~/dist/js/pages/dashboard.js"></script>--%>
+    <!-- endinject -->
+
+
+  
+
+
+</form>
+</body>
+</html>

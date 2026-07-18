@@ -1,0 +1,14 @@
+Faculty Name,Department,Unit Name,CompanyID,DeptID,FacultyID
+ARTS,English Language and Literary Study,English Language,2,1,2
+EDUCATION,Guidance and Counselling,Guidance,2,1,2
+SCIENCE,Mathematical Sciences,Computer Science,2,1,2
+SOCIAL SCIENCES,Sociology,Sociology,2,1,2
+ADMINISTRATION AND MANAGEMENT SCIENCES,Accounting,Accounting,2,1,2
+AGRICULTURE,Animal Sciences,Animal Sciences,2,1,2
+ENGINEERING,Electrical Engineering,Electrical Engineering,2,1,2
+LAW,Law,Law,2,1,2
+PHARMACY,Pharmacy,Pharmacy,2,1,2
+BASIC MEDICAL SCIENCES,Nursing,Nursing,2,1,2
+REGISTRY,Establishment and Training,Senior Staff Matters,2,1,2
+BURSARY,Final Accounting,Final Account,2,1,2
+INFORMATION AND COMMUNICATION TECHNOLOGY,Management and Information Sciences,Programming,2,1,2
