@@ -1,0 +1,389 @@
+﻿/* ===========================================
+   Payroll Management System
+   Modern Responsive Login Page
+   =========================================== */
+
+:root {
+    --primary: #2563EB;
+    --primary-dark: #1E40AF;
+    --secondary: #0F172A;
+    --white: #FFFFFF;
+    --light: #F8FAFC;
+    --border: #D9E2EC;
+    --text: #1F2937;
+    --muted: #6B7280;
+    --danger: #DC2626;
+}
+
+/* ===========================================
+   RESET
+=========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===========================================
+   BACKGROUND
+=========================================== */
+
+body {
+    background: linear-gradient( rgba(15,23,42,.70), rgba(15,23,42,.70) ), url("../images/bookkeeping.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* ===========================================
+   OVERLAY
+=========================================== */
+
+.overlay {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+/* ===========================================
+   CARD
+=========================================== */
+
+.login-card {
+    width: 960px;
+    max-width: 100%;
+    display: flex;
+    border-radius: 20px;
+    overflow: hidden;
+    background: rgba(255,255,255,.97);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 25px 60px rgba(0,0,0,.30);
+    animation: fadeIn .8s ease;
+}
+
+/* ===========================================
+   LEFT PANEL
+=========================================== */
+
+.login-panel {
+    flex: 1;
+    padding: 60px;
+}
+
+.system-title {
+    margin-bottom: 35px;
+}
+
+    .system-title h1 {
+        color: var(--primary);
+        font-size: 34px;
+        margin-bottom: 10px;
+    }
+
+    .system-title p {
+        color: var(--muted);
+        line-height: 1.6;
+    }
+
+/* ===========================================
+   ERROR PANEL
+=========================================== */
+
+.message-panel {
+    background: #FEE2E2;
+    color: #991B1B;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* ===========================================
+   INPUTS
+=========================================== */
+
+.input-group {
+    position: relative;
+    margin-bottom: 22px;
+}
+
+.input-icon {
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #64748B;
+}
+
+.form-control {
+    width: 100%;
+    height: 55px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding-left: 50px;
+    padding-right: 50px;
+    font-size: 15px;
+    transition: .3s;
+}
+
+    .form-control:focus {
+        outline: none;
+        border-color: var(--primary);
+        box-shadow: 0 0 10px rgba(37,99,235,.25);
+    }
+
+/* ===========================================
+   PASSWORD ICON
+=========================================== */
+
+.password-toggle {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #64748B;
+}
+
+    .password-toggle:hover {
+        color: var(--primary);
+    }
+
+/* ===========================================
+   OPTIONS
+=========================================== */
+
+.options-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+    .options-row label {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: #475569;
+    }
+
+    .options-row a {
+        color: var(--primary);
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+        .options-row a:hover {
+            text-decoration: underline;
+        }
+
+/* ===========================================
+   BUTTON
+=========================================== */
+
+.login-btn {
+    width: 100%;
+    height: 55px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient( 135deg, var(--primary), var(--primary-dark) );
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+    .login-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px rgba(37,99,235,.35);
+    }
+
+    .login-btn:disabled {
+        opacity: .75;
+        cursor: not-allowed;
+    }
+
+/* ===========================================
+   BRANDING
+=========================================== */
+
+.branding-panel {
+    width: 340px;
+    background: linear-gradient( 180deg, #2563EB, #1E3A8A );
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px;
+}
+
+.logo {
+    width: 170px;
+    margin-bottom: 25px;
+    transition: .4s;
+}
+
+    .logo:hover {
+        transform: scale(1.05);
+    }
+
+.branding-panel h2 {
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.branding-panel p {
+    line-height: 1.8;
+    opacity: .9;
+}
+
+.version {
+    margin-top: 30px;
+    padding: 8px 18px;
+    border: 1px solid rgba(255,255,255,.35);
+    border-radius: 30px;
+    font-size: 13px;
+}
+
+/* ===========================================
+   FOOTER
+=========================================== */
+
+footer {
+    margin-top: 25px;
+    text-align: center;
+    color: white;
+    line-height: 1.8;
+    font-size: 14px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,.4);
+}
+
+/* ===========================================
+   ANIMATION
+=========================================== */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===========================================
+   TABLET
+=========================================== */
+
+@media(max-width:900px) {
+
+    .login-card {
+        flex-direction: column;
+    }
+
+    .branding-panel {
+        width: 100%;
+        order: -1;
+        padding: 35px;
+    }
+
+    .login-panel {
+        padding: 40px;
+    }
+
+    .logo {
+        width: 140px;
+    }
+}
+
+/* ===========================================
+   MOBILE
+=========================================== */
+
+@media(max-width:600px) {
+
+    .overlay {
+        padding: 15px;
+    }
+
+    .login-panel {
+        padding: 25px;
+    }
+
+    .system-title {
+        text-align: center;
+    }
+
+        .system-title h1 {
+            font-size: 28px;
+        }
+
+    .options-row {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+
+    .branding-panel {
+        padding: 30px 20px;
+    }
+
+    .logo {
+        width: 120px;
+    }
+
+    .branding-panel h2 {
+        font-size: 22px;
+    }
+
+    .form-control {
+        height: 50px;
+        font-size: 14px;
+    }
+
+    .login-btn {
+        height: 50px;
+    }
+
+    footer {
+        font-size: 12px;
+    }
+}
+
+/* ===========================================
+   SMALL PHONES
+=========================================== */
+
+@media(max-width:400px) {
+
+    .system-title h1 {
+        font-size: 24px;
+    }
+
+    .branding-panel h2 {
+        font-size: 18px;
+    }
+
+    .branding-panel p {
+        font-size: 13px;
+    }
+}

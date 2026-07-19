@@ -1,86 +1,282 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="LoginPage.aspx.cs" Inherits="PayrollManager.WelcomePage" %>
+﻿<%@ Page Language="C#" AutoEventWireup="true"
+    CodeBehind="LoginPage.aspx.cs"
+    Inherits="PayrollManager.WelcomePage" %>
 
+<!DOCTYPE html>
 
+<html lang="en">
 
+<head runat="server">
 
-<html>
-<head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login</title>
 
-    <style>
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1" />
 
-        body 
-        {
-            background-image: url('../images/bookkeeping.jpg');
-            background-repeat: no-repeat;
-            background-size: cover;
-          
-        }
+    <title>
+        Bursary Management System | Login
+    </title>
 
-    </style>
-    
+    <link href="Content/font-awesome.min.css" rel="stylesheet" />
+    <link href="Content/login.css" rel="stylesheet" />
 
 </head>
 
-
 <body>
 
-    <link rel="stylesheet" type="text/css" href="styles.css" /> 
-    <link href="Content/style.css" rel="stylesheet" />
-<link href="Content/font-awesome.min.css" rel="stylesheet" />
-    <section class="w3l-hotair-form">
+<form id="form1" runat="server">
 
-     
-        <div class="container"  style="align-content:center; left:50%">
-            <!-- /form -->
-            <div class="workinghny-form-grid" style="align-content:center; left:50%">
-                <div class="main-hotair" style="align-content:center; left:10%">
-                    <div class="content-wthree " style="align-content:center" >
-                    <h1 style="color:blue">User Login</h1>
-                      
-                        <form action="#" runat="server" method="post">
-                            <asp:ScriptManager runat="server" EnablePageMethods="true" ID="scriptmanager2"></asp:ScriptManager>
+<asp:ScriptManager
+    ID="scriptmanager2"
+    runat="server"
+    EnablePageMethods="true">
+</asp:ScriptManager>
 
-                           
+<div class="overlay">
 
-                         <asp:Label id="asplbl" runat="server"  BackColor="Blue" ForeColor="White" Font-Bold="true"  ></asp:Label> <br />
-                            <br />
-                            <input type="email" runat="server" class="text" name="text" id="txtusername" placeholder="email address" required autofocus/>
-                           
+<div class="login-card">
 
-                            <input type="password" runat="server" class="password" name="password" id="txtpassword" placeholder="*****" required autofocus/>
-                            <button class="btn" type="submit" runat="server" id="btnLoginNow" onserverclick="btnLoginNow_ServerClick">Log In</button>
-                           
+<!-- =================================== -->
+<!-- LEFT PANEL -->
+<!-- =================================== -->
 
-<%--                            <p class="account" ><a href="ForgotPassword.aspx" style="position:relative; left:-7%">Forgot Password</a></p>--%>
+<div class="login-panel">
 
-                        </form>
+<div class="system-title">
 
+<h1>Welcome Back</h1>
 
-                    </div>
-                    <div class="w3l_form align-self">
-                        <div class="left_grid_info">
-                        
-                          
-                            <img src="images/Bursary.png" alt="" class="img-fluid" width="200"  height="200"  style="align-content:center"  />
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <!-- //form -->
-        </div>
-        <!-- copyright-->
-        <div class="copyright text-center">
-            <p class="copy-footer-29" style="color:blue">
-              &copy; <%=DateTime.Now.Year %> Bursary Management System All rights reserved  <a href="#" style="color:blue"></a>
+<p>
 
-                <%--  &copy; <%=DateTime.Now.Year %> Result Processing Management System All rights reserved | Developed by <a href="#">#</a>--%>
-            </p>
-        </div>
-        <!-- //copyright-->
-    </section>
+Sign in to access the
+
+<strong>SASBursary Financial Management Information System</strong>
+
+</p>
+
+</div>
+
+<asp:Panel
+    ID="pnlMessage"
+    runat="server"
+    CssClass="message-panel"
+    Visible="false">
+
+<asp:Label
+    ID="asplbl"
+    runat="server">
+</asp:Label>
+
+</asp:Panel>
+
+<!-- EMAIL -->
+
+<div class="input-group">
+
+<i class="fa fa-envelope input-icon"></i>
+
+<input
+    runat="server"
+    id="txtusername"
+    type="email"
+    class="form-control"
+    placeholder="Email Address"
+    autocomplete="username"
+    required />
+
+</div>
+
+<!-- PASSWORD -->
+
+<div class="input-group">
+
+<i class="fa fa-lock input-icon"></i>
+
+<input
+    runat="server"
+    id="txtpassword"
+    type="password"
+    class="form-control"
+    placeholder="Password"
+    autocomplete="current-password"
+    required />
+
+<span
+    id="togglePassword"
+    class="password-toggle">
+
+<i
+    id="passwordIcon"
+    class="fa fa-eye">
+</i>
+
+</span>
+
+</div>
+
+<!-- REMEMBER -->
+
+<div class="options-row">
+
+<label>
+
+<input
+    type="checkbox"
+    id="rememberMe" />
+
+Remember Me
+
+</label>
+
+<a href="ForgotPassword.aspx">
+
+Forgot Password?
+
+</a>
+
+</div>
+
+<!-- LOGIN BUTTON -->
+
+<button
+
+    runat="server"
+
+    id="btnLoginNow"
+
+    type="submit"
+
+    class="login-btn"
+
+    onserverclick="btnLoginNow_ServerClick">
+
+<span id="btnText">
+
+<i class="fa fa-sign-in"></i>
+
+Sign In
+
+</span>
+
+</button>
+
+</div>
+
+<!-- =================================== -->
+<!-- RIGHT PANEL -->
+<!-- =================================== -->
+
+<div class="branding-panel">
+
+<img
+
+src="images/Bursary.png"
+
+alt="Bursary Logo"
+
+class="logo" />
+
+<h2>
+
+Payroll & Bursary
+
+Management System
+
+</h2>
+
+<p>
+
+Secure Payroll Processing
+
+<br />
+
+Employee Management
+
+<br />
+
+Financial Reporting
+
+</p>
+
+<div class="version">
+
+Version 1.0.0
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>
+
+© <%= DateTime.Now.Year %>
+
+SASBursary Financial Management Information System
+
+</p>
+
+<p>
+
+Designed & Developed by
+
+<strong>OOU ICT </strong>
+
+</p>
+
+</footer>
+
+</div>
+
+</form>
+
+<script>
+
+    const password = document.getElementById("<%=txtpassword.ClientID%>");
+
+    const toggle = document.getElementById("togglePassword");
+
+    const icon = document.getElementById("passwordIcon");
+
+    toggle.onclick = function () {
+
+        if (password.type === "password") {
+
+            password.type = "text";
+
+            icon.classList.remove("fa-eye");
+
+            icon.classList.add("fa-eye-slash");
+
+        }
+
+        else {
+
+            password.type = "password";
+
+            icon.classList.remove("fa-eye-slash");
+
+            icon.classList.add("fa-eye");
+
+        }
+
+    };
+
+    document.getElementById("form1").addEventListener("submit", function () {
+
+        const button = document.getElementById("<%=btnLoginNow.ClientID%>");
+
+    button.disabled = true;
+
+    button.innerHTML = "<i class='fa fa-spinner fa-spin'></i> Signing In...";
+
+});
+
+</script>
 
 </body>
+
 </html>

@@ -275,6 +275,24 @@ Build and run using IIS Express.
 
 ---
 
+## 🖼 System Preview
+
+---
+
+### Login Page
+
+
+![Login Page](AppImages/LoginPage.png "Login Page")
+
+
+---
+
+### Dashboard
+
+![Dashboard](AppImages/Dashboard.png "Dashboard Page")
+
+---
+
 
 
 

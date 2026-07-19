@@ -1335,7 +1335,7 @@
         <hr />
         <footer class="main-footer">
 
-            <p style="color: blue">&copy; <%= DateTime.Now.Year%> BURSARY MANAGEMENT SYSTEM <a style="color: blue" href="#" target="_blank"></a></p>
+            <p style="color: blue">&copy; <%= DateTime.Now.Year%> SASBursary Financial Management Information System <a style="color: blue" href="#" target="_blank"></a></p>
 
               <%-- <p style="color: darkblue">&copy; <%= DateTime.Now.Year%> Result Processing Management System | Developed by <a style="color: #FF0000" href="#" target="_blank">#</a></p>--%>
 
