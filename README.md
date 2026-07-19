@@ -254,7 +254,7 @@ PayrollManager
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/PayrollManager.git
+git clone https://github.com/DammySmartSolutions/SASBURSARY.git
 ```
 
 Open
